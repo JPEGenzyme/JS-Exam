@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/media.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Movies</title>
+</head>
+
+<body>
+
+  <div class="container py-5">
+    <div class="left-bar bg-white d-flex flex-column position-fixed top-0 justify-content-between align-items-center"
+      id="leftBar">
+      <img src="./images/logo.png" class="py-4 w-50" alt="">
+      <button id="toggleBtn">☰</button>
+      <div class="mb-5 d-flex flex-column gap-2">
+        <a href=""><i class="fa-solid fa-globe text-black"></i></a>
+        <i class="fa-solid fa-share-nodes"></i>
+      </div>
+    </div>
+
+    <nav class="sidebar p-4 position-fixed top-0 bg-black d-flex flex-column justify-content-between" id="sidebar">
+      <div class="sideUp text-white">
+        <a href="#" data-type="now_playing">Now Playing</a>
+        <a href="#" data-type="popular">Popular</a>
+        <a href="#" data-type="top_rated">Top Rated</a>
+        <a href="#" data-type="trending">Trending</a>
+        <a href="#" data-type="upcoming">Upcoming</a>
+        <a href="#footer" data-type="contact">Contact Us</a>
+      </div>
+      <div class="sideDown d-flex flex-column">
+        <div class="text-white d-flex gap-2 mb-2">
+          <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-solid fa-globe"></i></a>
+        </div>
+        <div>
+          <p class="m-0">Copyright @ 2022 All Rights Reserved.</p>
+          <p>Created by <span>Housam Ramadan</span></p>
+        </div>
+      </div>
+    </nav>
+
+    <div class="content container">
+      <div class="text-center">
+        <input type="text" id="movieInput" class="border border-white rounded-pill mb-4 text-white p-3"
+          placeholder="Search">
+      </div>
+
+      <div id="moviesContainer" class="movies row g-5 ">
+
+      </div>
+    </div>
+
+    <footer id="footer">
+      <h3 class="text-white fw-light">Contact US</h3>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 position-relative">
+          <input type="text" class="text-white w-100 text-center" id="nameInput" placeholder="Enter Your Name">
+          <p id="nameMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid Name</p>
+        </div>
+        <div class="col-12 col-md-6 position-relative">
+          <input type="text" class="text-white w-100 text-center" id="emailInput" placeholder="Enter Your Email">
+          <p id="emailMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid Email</p>
+        </div>
+        <div class="col-12 col-md-6 position-relative">
+          <input type="text" class="text-white w-100 text-center" id="phoneInput" placeholder="Enter Your Phone Number"
+            maxlength="11">
+          <p id="phoneMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid phone number</p>
+        </div>
+        <div class="col-12 col-md-6 position-relative">
+          <input type="number" class="text-white w-100 text-center" id="ageInput" placeholder="Enter Your Age">
+          <p id="ageMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid Age</p>
+        </div>
+        <div class="col-12 col-md-6 position-relative">
+          <input type="password" class="text-white w-100 text-center" id="passwordInput"
+          placeholder="Enter Your Password">
+          <p id="passwordMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid Age</p>
+        </div>
+        <div class="col-12 col-md-6 position-relative">
+          <input type="password" class="text-white w-100 text-center" id="repasswordInput" placeholder="ReEnter Password">
+          <p id="repasswordMsg" class="text-danger position-absolute start-0 top-100" style="display:none; bottom:-20px; left:0;">Invalid Age</p>
+        </div>
+      </div>
+      <button class="btn mt-4"> Submit</button>
+
+    </footer>
+  </div>
+
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+
+</body>
+
+</html>
